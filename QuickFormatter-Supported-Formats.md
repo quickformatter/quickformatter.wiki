@@ -56,4 +56,4 @@ QuickFormatter can handle datasets up to 5MB in size. For larger datasets, we re
 - For conversion tools, please ensure your data is valid in its original format for the best results.
 - While we strive for broad compatibility, some highly specialized or non-standard variations of these formats may not be fully supported.
 
-If you encounter any issues with a specific format or have questions about compatibility, please don't hesitate to [contact us](contact.md) or check our [FAQ](faq.md) for more information.
+If you encounter any issues with a specific format or have questions about compatibility, please don't hesitate to [contact us](https://quickformatter.com/contact).
