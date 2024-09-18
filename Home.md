@@ -16,8 +16,7 @@ QuickFormatter.com offers a variety of tools to help you easily format, validate
 
 - [User Guide](user-guide.md)
 - [Supported Formats](supported-formats.md)
-- [FAQ](faq.md)
-- [Troubleshooting](troubleshooting.md)
+
 
 ## Reporting Issues
 
