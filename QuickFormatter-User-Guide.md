@@ -1,4 +1,3 @@
-# QuickFormatter User Guide
 
 Welcome to the QuickFormatter User Guide! This guide will help you navigate and use our suite of online formatting and conversion tools effectively.
 
